@@ -1,0 +1,15 @@
+flask
+flask-socketio
+groq
+flask-cors
+geopy
+python-dotenv
+requests
+gevent
+pymongo
+certifi
+mongomock
+dnspython
+PyJWT
+werkzeug
+gunicorn[gevent]
